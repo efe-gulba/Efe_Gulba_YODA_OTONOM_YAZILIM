@@ -1,0 +1,8 @@
+Missing speed values = 2
+The total measurement = 59
+Average speed = 15.72
+Max speed = 34.4
+The car reached max speed at 41
+The car stopped for 15 seconds
+The car exceeded the 30 km/h speed limit for 9 times
+The car traveled 257.69 meters
