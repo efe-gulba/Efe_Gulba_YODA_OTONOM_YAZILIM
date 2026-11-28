@@ -1,4 +1,5 @@
 # Efe_Gulba_YODA_OTONOM_YAZILIM  
 Ödevler:  
 Otonom Araçların Raporlarının İncelenmesi  
-Git ve Github Temelleri
+Git ve Github Temelleri   
+Python projeleri
