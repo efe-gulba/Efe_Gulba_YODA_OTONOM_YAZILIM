@@ -1,0 +1,1 @@
+[{"ad": "Efe", "hesap_no": "1000", "bakiye": 1000.0, "islem_gecmisi": [{"islem": "Para yatirma", "tutar": 1000.0, "bakiye": 1000.0}]}, {"ad": "Ali", "hesap_no": "1001", "bakiye": 700.0, "islem_gecmisi": [{"islem": "Para yatirma", "tutar": 1500.0, "bakiye": 1500.0}, {"islem": "Para cekme", "tutar": 800.0, "bakiye": 700.0}]}]
