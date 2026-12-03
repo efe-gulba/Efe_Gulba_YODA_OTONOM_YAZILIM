@@ -2,4 +2,5 @@
 Ödevler:  
 Otonom Araçların Raporlarının İncelenmesi  
 Git ve Github Temelleri   
-Python projeleri
+Python projeleri  
+OpenCV ve YOLO (Yüz takibi projesi)
