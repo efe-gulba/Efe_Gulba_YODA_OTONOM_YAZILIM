@@ -3,4 +3,5 @@
 Otonom Araçların Raporlarının İncelenmesi  
 Git ve Github Temelleri   
 Python projeleri  
-OpenCV ve YOLO (Yüz takibi projesi)
+OpenCV ve YOLO (Yüz takibi projesi)  
+Otonom Araç Simülasyon Projesi
