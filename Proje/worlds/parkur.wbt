@@ -1,0 +1,161 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/Road.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/citroen/CitroenCZero.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/GenericTrafficLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/TrafficCone.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.02355786183420922 -0.9897035492946451 -0.1411804223657876 5.949007971802557
+  position -125.50983636340341 43.62837147666583 56.22536162958559
+}
+TexturedBackground {
+}
+Solid {
+  translation -25 20 1.5
+  rotation 0 0 1 1.1504440784612413
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../../levhalar/saga_mecburi.PNG"
+          ]
+        }
+      }
+      geometry Box {
+        size 0.02 2 2
+      }
+    }
+  ]
+  name "saga mecburi"
+}
+Solid {
+  translation 20 62 1.5
+  rotation 0 0 1 -0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../../levhalar/sola_donulmez.PNG"
+          ]
+        }
+      }
+      geometry Box {
+        size 0.02 2 2
+      }
+    }
+  ]
+  name "sola donulmez"
+}
+Solid {
+  translation 55 55 1.5
+  rotation 0 0 1 -1.2831853071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../../levhalar/saga_donulmez.PNG"
+            ""
+          ]
+        }
+      }
+      geometry Box {
+        size 0.02 2 2
+      }
+    }
+  ]
+  name "saga donulmez"
+}
+Solid {
+  translation 78 26 1.5
+  rotation 0 0 1 -2.5663706143591725
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../../levhalar/sola_mecburi.PNG"
+          ]
+        }
+      }
+      geometry Box {
+        size 0.02 2 2
+      }
+    }
+  ]
+  name "sola mecburi"
+}
+GenericTrafficLight {
+  translation 10 -1.5 0
+  rotation 0 0 1 3.116814692820414
+  state "red"
+}
+CitroenCZero {
+  translation 10 0.8 0.4
+  rotation 0.4501752131711824 -0.19065860282123487 0.8723483103763858 0.06606764711483094
+  controller "robotaksi"
+  sensorsSlotFront [
+    Lidar {
+      maxRange 15
+    }
+    Camera {
+      translation 0.4 0 1
+      rotation 0 1 0 0.18
+      width 200
+      height 200
+    }
+  ]
+}
+RectangleArena {
+  translation 0 0 -0.005
+  floorSize 200 200
+}
+Road {
+  width 6
+  rightBorder FALSE
+  leftBorder FALSE
+  wayPoints [
+    -1 2.5 0
+    50 0 0
+    80 30 0
+    50 60 0
+    0 60 0
+    -30 30 0
+    -12 3 0
+    -1 2.5 0
+  ]
+  splineSubdivision 7
+}
+TexturedBackgroundLight {
+}
+Solid {
+  translation 30 -1.2 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../../levhalar/dur.PNG"
+          ]
+        }
+      }
+      geometry Box {
+        size 0.02 2 2
+      }
+    }
+  ]
+  name "dur"
+}
+TrafficCone {
+  translation 5 57 0
+  scale 5
+  name "cone"
+}
